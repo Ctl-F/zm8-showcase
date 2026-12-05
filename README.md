@@ -1,2 +1,42 @@
 # zm8-showcase
 Game Maker 8 inspired game engine
+
+zgm8 is a game engine and editor for 2D and 3D games, inspired by the directness
+of GameMaker 8 and written from scratch in Zig. Make sprites, objects, rooms and
+scripts, press F5, and your game runs.
+
+> This repository showcases the engine. The engine's source is not public.
+
+## One window, all the tools
+
+- Dockable editor with visual editors for sprites, rooms, objects, tables,
+  paths, fonts, sounds and music
+- Built-in paint tool with animation timeline, onion skinning and collision masks
+- Waveform editor and piano-roll music editor
+- Code editor with highlighting, completion, signature help, formatting and
+  go-to-definition
+- Debugger with breakpoints, stepping, variables and watches
+- Searchable built-in documentation (F1) and project-wide search (Ctrl+P)
+
+## ZML, its own scripting language
+
+Dynamically typed and familiar to GML users, with additions such as structs,
+enums, tuples, `select` expressions, `defer` and first-class functions. When a
+script isn't fast enough, drop down to native Zig modules.
+
+## 2D and 3D
+
+- Sprites, tiles with automatic terrain rules, surfaces, views and particles
+- 3D levels built from tiles: floors, ramps, walls and ceilings, edited in a
+  3D view with a first-person fly camera
+- 3D drawing with lights, fog, shadows and post effects
+- Custom shaders in the engine's shading language, ZSL
+- Rendering on SDL3 GPU with Vulkan
+
+## The rest of the box
+
+- Keyboard, mouse, gamepad and rebindable input actions
+- Multiplayer with host/join codes and a self-hostable relay server
+- Data structures, tables, JSON, file access and included files
+- Export to a packaged game
+- Projects are plain files in a folder, so they diff and merge with git
