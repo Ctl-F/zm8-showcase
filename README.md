@@ -7,6 +7,39 @@ scripts, press F5, and your game runs.
 
 > This repository showcases the engine. The engine's source is not public.
 
+## Screenshots
+
+### A game running
+
+A first-person prototype made with the engine.
+
+| ![First-person view holding a crowbar](screenshots/game-crowbar.png) | ![First-person view holding a cannon, with fire effects](screenshots/game-cannon.png) |
+|---|---|
+
+### Building levels in 3D
+
+![Room editor in 3D with the fly camera and tile hotbar](screenshots/room-editor-3d.png)
+
+### The same room in 2D
+
+![Room editor in 2D](screenshots/room-editor-2d.png)
+
+### Code and object events
+
+![Object editor with event code beside a script](screenshots/code-editor.png)
+
+### Sprites
+
+![Sprite editor with frame timeline and animation preview](screenshots/sprite-editor.png)
+
+### Music
+
+![Piano-roll music editor with voice settings](screenshots/music-editor.png)
+
+### Data tables
+
+![Table editor](screenshots/table-editor.png)
+
 ## One window, all the tools
 
 - Dockable editor with visual editors for sprites, rooms, objects, tables,
