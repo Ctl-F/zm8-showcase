@@ -1,7 +1,7 @@
 # zm8-showcase
 Game Maker 8 inspired game engine
 
-zgm8 is a game engine and editor for 2D and 3D games, inspired by the directness
+zm8 (pronounced "zmate") is a game engine and editor for 2D and 3D games, inspired by the directness
 of GameMaker 8 and written from scratch in Zig. Make sprites, objects, rooms and
 scripts, press F5, and your game runs.
 
